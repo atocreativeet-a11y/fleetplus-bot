@@ -1,0 +1,28 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+model User {
+  id              Int      @id @default(autoincrement())
+  telegramId      String   @unique
+  fullName        String
+  phone           String?
+
+  homeLatitude    Float?
+  homeLongitude   Float?
+  homeArea        String?
+
+  workArea        String?
+
+  commuteStart    String?
+  commuteEnd      String?
+
+  isPaused        Boolean @default(false)
+
+  createdAt       DateTime @default(now())
+}
