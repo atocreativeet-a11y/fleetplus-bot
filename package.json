@@ -11,6 +11,8 @@
   },
   "dependencies": {
     "@prisma/client": "^5.0.0",
+    "@supabase/ssr": "^0.10.3",
+    "@supabase/supabase-js": "^2.106.0",
     "dotenv": "^16.0.0",
     "prisma": "^5.0.0",
     "telegraf": "^4.16.3",
